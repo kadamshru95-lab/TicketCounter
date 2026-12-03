@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ticket Counter Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎟️ TICKET COUNTER GAME</h1>
+    <p>Answer DSA Questions and Sell Tickets!</p>
+</header>
+
+<div class="dashboard">
+
+    <div class="stats">
+
+        <div class="card">
+            <h3>🏆 Score</h3>
+            <h2 id="score">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>🎫 Tickets Sold</h3>
+            <h2 id="sold">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>❤️ Lives</h3>
+            <h2 id="lives">❤️❤️❤️</h2>
+        </div>
+
+        <div class="card">
+            <h3>👥 Customers</h3>
+            <h2 id="total">0</h2>
+        </div>
+
+    </div>
+
+    <div class="main-container">
+
+        <div class="queue-section">
+
+            <h2>👥 Customer Queue (FIFO)</h2>
+
+            <div id="queue" class="queue">
+                No Customers Waiting
+            </div>
+
+            <button onclick="addCustomer()">
+                + Add Customer
+            </button>
+
+        </div>
+
+        <div class="game-section">
+
+            <h2>🎯 Customer Question</h2>
+
+            <h3 id="customer">Waiting for Customer...</h3>
+
+            <div class="question-box">
+
+                <h3 id="question">
+                    Click Serve Customer to Start
+                </h3>
+
+                <div id="options"></div>
+
+            </div>
+
+            <h3>😡 Customer Anger</h3>
+
+            <div class="anger-bar">
+                <div id="anger"></div>
+            </div>
+
+            <button onclick="serveCustomer()">
+                Serve Customer
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="result">
+        <h2 id="message">Welcome to Ticket Counter!</h2>
+    </div>
+
+    <button class="reset" onclick="resetGame()">
+        🔄 Restart Game
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

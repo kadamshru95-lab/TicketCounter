@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f3ff;
+}
+
+header {
+    background: linear-gradient(90deg, #5636d9, #9565f5);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+.dashboard {
+    width: 90%;
+    margin: 25px auto;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.card h3 {
+    color: #5636d9;
+}
+
+.card h2 {
+    margin-top: 12px;
+    color: #333;
+}
+
+.main-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.queue-section,
+.game-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+h2 {
+    color: #5636d9;
+    margin-bottom: 20px;
+}
+
+.queue {
+    min-height: 100px;
+    padding: 15px;
+    background: #f1edff;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.customer-item {
+    background: #dcd1ff;
+    padding: 15px;
+    margin: 8px 0;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.customer-item:first-child {
+    background: #a8e6cf;
+}
+
+.question-box {
+    background: #f1edff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+.question-box h3 {
+    margin-bottom: 15px;
+}
+
+.option {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    background: #dcd1ff;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.option:hover {
+    background: #b9a4ff;
+}
+
+button {
+    background: #6545dc;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #4325b5;
+}
+
+.anger-bar {
+    width: 100%;
+    height: 20px;
+    background: #ddd;
+    border-radius: 20px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+#anger {
+    height: 100%;
+    width: 0%;
+    background: #ff4444;
+    transition: 0.3s;
+}
+
+.result {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+.result h2 {
+    margin: 0;
+}
+
+.reset {
+    display: block;
+    margin: 20px auto;
+    background: #e74c3c;
+}
+
+@media(max-width: 700px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .main-container {
+        grid-template-columns: 1fr;
+    }
+}
